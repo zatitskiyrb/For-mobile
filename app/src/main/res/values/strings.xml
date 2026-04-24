@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Transaction Reader</string>
+    <string name="accessibility_description">Читает список транзакций с экрана банковских приложений (Сбербанк, Т-Банк, Альфа-Банк, Revolut) и отправляет их в Telegram-бот. Приложение не хранит данные и не передаёт их третьим лицам.</string>
+</resources>
